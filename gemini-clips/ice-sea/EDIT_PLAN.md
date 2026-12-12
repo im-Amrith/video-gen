@@ -3,7 +3,7 @@
 | Slot | Ref time (s) | Len | Clip | In-out in clip (s) | Notes |
 |---|---|---|---|---|---|
 | 1 | 0.00-4.38 | 4.38 | first5.mp4 | 0.0-4.38 | 1920x1080 file with the picture in the middle: cropped to 608x1080 |
-| 2 | 4.38-5.88 | 1.50 | g1 | 2.8-4.3 | ice bursts up around him |
+| 2 | 4.38-5.88 | 1.50 | g1 | 3.05-3.80 at 0.5x (minterpolate mci) + slow push-in 1.00→1.10 | ice bursts up around him, slow motion |
 | 3+4 | 5.88-7.79 | 1.91 | g2 | 0.3-2.2 | churning ice, hammer in hand (hammer turns into a shield after ~3.5 s: don't use) |
 | 5 | 7.79-8.38 | 0.59 | g3 | 2.2-2.8 | top-down spiral crater |
 | 6 | 8.38-9.25 | 0.87 | g3 | 3.1-4.0 | lightning strike, burns to white (late frames get a colour tint: graded out) |
