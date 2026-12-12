@@ -9,12 +9,11 @@ so every cut lands where the reference's music cuts. Wan clips are 16 fps; every
 
 | # | Final time | Clip | Source | Treatment |
 |---|---|---|---|---|
-| 1 | 0.00-4.20 | shot2 | 0.0-2.4 | 0.57x slow-mo, push-in 1.00→1.06 (titan in the spray, knight from behind) |
-| 2 | 4.20-8.90 | shot3 | 0.2-4.9 | push-in 1.00→1.04 (spear ignites) |
-| 3 | 8.90-11.70 | shot4 | 0.0-2.8 | spear raised and swung |
-| 4 | 11.70-12.50 | shot5 | 1.0-1.8 | reaction: he doesn't flinch, push-in |
-| 5 | 12.50-13.20 | shot4 | 3.6-4.3 | mist rolls past him |
-| 6 | 13.20-15.70 | shot6 | 0.0-3.6 | 1.44x speed, visor closes on the last frame |
+| 1 | 0.00-3.00 | shot1 | 0.4-4.9 | 1.5x speed, push-in 1.00→1.04 (titan rises out of the water) |
+| 2 | 3.00-4.20 | shot2 | 0.0-1.2 | spray wall, cut before the knight turns |
+| 3 | 4.20-8.90 | shot3 | 0.2-4.9 | push-in 1.00→1.04 (spear ignites) |
+| 4 | 8.90-13.20 | shot4 | 0.0-4.3 | spear raised, swung, mist rolls past |
+| 5 | 13.20-15.00 | shot5 | 2.0-3.8 | calm face, push-in 1.00→1.06 |
+| 6 | 15.00-15.70 | black | - | as the reference |
 
-Shot1 (the titan rising) wasn't uploaded; slot 1 uses shot2's opening instead. Shot5 (no helmet) and shot6
-(helmet on) are separated by a cut back to the wide, which hides most of the helmet jump.
+v2 (owner's notes): added shot1, removed the knight turning (old 3-4 s), dropped shot6 so the whole edit stays without a helmet.
