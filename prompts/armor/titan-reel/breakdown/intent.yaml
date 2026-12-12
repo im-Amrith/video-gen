@@ -1,0 +1,32 @@
+mode: ai
+generate: all
+swaps:
+- from: the man in the foreground (dark sci-fi suit)
+  to: an original knight of about 30, short dark wet hair, stubble, thin scar on his
+    left cheek, worn silver plate armour, frayed grey cape, plain longsword
+  image: null
+- from: the horned giant with a white halo
+  to: a hundred-metre titan in smooth black obsidian plate armour, crown of jagged
+    backswept horns, ring of floating white embers
+  image: null
+- from: sea of clouds in daylight
+  to: endless flooded salt flat in a black-and-white rain storm
+  image: null
+- from: glowing sword
+  to: colossal spear whose head glows ice-blue (the only colour)
+  image: null
+model: wan-2.2
+adapt:
+- at: 0.0
+  source: giant lands from the sky onto the clouds
+  why: new setting is a flooded flat
+  now: the titan rises up out of the water
+- at: 4.2
+  source: draws the blade from its sheath
+  why: weapon is now a spear
+  now: drags the spear up out of the water and its head ignites
+- at: 8.9
+  source: swings the blade sideways at the man
+  why: a spear thrusts
+  now: drives the spear down into the water a metre in front of the knight
+strategy: frames

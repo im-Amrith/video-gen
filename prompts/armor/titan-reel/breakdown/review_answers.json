@@ -1,0 +1,272 @@
+{
+ "by": "claude",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-4.20",
+   "label_probs": {
+    "ai_video": 0.6,
+    "film_footage": 0.25,
+    "cg_3d": 0.15
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "giant's outline smears and its wing/cape texture boils during the landing",
+    "cloud sea moves as one soft mass with no parallax layers",
+    "the slow floaty landing and a slight frame shake typical of image-to-video"
+   ],
+   "description": "Over-the-shoulder low wide: a horned armoured giant with a white halo drops onto a sea of clouds; the cloud shockwave rolls toward the man in the foreground.",
+   "narrative": {
+    "role": "hook",
+    "point": "scale: a lone man faces a colossal being"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "4.20-8.90",
+   "label_probs": {
+    "ai_video": 0.6,
+    "film_footage": 0.25,
+    "cg_3d": 0.15
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "claws and blade guard morph slightly between frames",
+    "the glowing blade appears as a flat bright band with no consistent edges",
+    "smear frame at the cut out (8.87 s)"
+   ],
+   "description": "Low close shot sliding left to right along the giant's clawed arm as it draws a long glowing white-blue blade.",
+   "narrative": {
+    "role": "build",
+    "point": "the weapon comes out"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "8.90-13.20",
+   "label_probs": {
+    "ai_video": 0.6,
+    "film_footage": 0.25,
+    "cg_3d": 0.15
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "giant's silhouette and halo wobble",
+    "the blade arc has no motion blur consistent with its speed"
+   ],
+   "description": "Back over the shoulder: the giant stands tall and swings the glowing blade in an arc toward the man.",
+   "narrative": {
+    "role": "climax",
+    "point": "the strike"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "13.20-15.03",
+   "label_probs": {
+    "ai_video": 0.55,
+    "film_footage": 0.4,
+    "live_action": 0.05
+   },
+   "image_source": "ai_image",
+   "evidence": [
+    "near-static face with very smooth skin and a slow drift",
+    "the face strongly resembles a real well-known actor: this is either an AI likeness or footage cut from a film, so it must not be copied"
+   ],
+   "description": "Close-up of the man's calm face lit cold blue by the blade passing beside him.",
+   "narrative": {
+    "role": "payoff",
+    "point": "he doesn't flinch"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "15.03-15.70",
+   "label_probs": {
+    "static_hold": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "black end frame"
+   ],
+   "description": "0.7 s of black at the end.",
+   "narrative": {
+    "role": "end",
+    "point": "cut to black"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": "4 hard cuts of ~4 s each, slow; cuts land on big orchestral hits, then 0.7 s black."
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "A lone man stands still while a colossal horned armoured giant lands, draws a glowing blade and swings at him; he never flinches.",
+  "hook": "0-1 s: the giant is already falling out of the sky toward the man seen from behind: scale contrast in the first frame.",
+  "highlights": [
+   "Over-the-shoulder framing for every giant shot keeps the human in frame for scale",
+   "Four slow 4-s shots, each one beat (land, draw, swing, face): no filler",
+   "Ends on a calm face instead of the impact: the payoff is the reaction"
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [],
+  "missed": []
+ }
+}
