@@ -24,8 +24,8 @@ every 0.5-1.7 s.
 
 ## Keep it consistent with your first 5 s
 Grab a frame of the knight from your Gemini clip (around 4 s) and give it to Nano Banana (or ChatGPT) as a reference for
-**every** start frame below: "same knight, same armour and helm as in the reference image". Use the same weapon as in
-your first 5 s (written as "his sword" here: change the word if yours is a hammer).
+**every** start frame below: "same knight, same armour and helm as in the reference image". The knight uses a **hammer**: the paste-ready
+hammer prompts are in `VIDS_PROMPTS.md`.
 
 **Style line (start of every image prompt):** Photorealistic black-and-white film still, true monochrome, crushed
 blacks, silver highlights, heavy 35 mm grain, halation, night storm over a frozen sea, lightning the only light,
